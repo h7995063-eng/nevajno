@@ -1,1 +1,3 @@
-window.API_URL = localStorage.getItem("API_URL") || "https://athletics-des-shop-arrivals.trycloudflare.com";
+if (!window.API_URL) {
+  window.API_URL = "https://athletics-des-shop-arrivals.trycloudflare.com";
+}
